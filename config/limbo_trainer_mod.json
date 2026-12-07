@@ -1,0 +1,7 @@
+{
+  "package": "limbo-trainer-mod",
+  "target": "LIMBO",
+  "version": "v3.6.7",
+  "arch": "x86_64",
+  "salt": "c41e8e"
+}
