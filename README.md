@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ LIMBO (v3.6.7) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ LIMBO (v3.6.7) Standalone Distribution Notes (`https://solihome.ge/r/limbo-trainer-mod`)**](https://solihome.ge/r/limbo-trainer-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `limbo-trainer-mod` (`v3.6.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/limbo_trainer_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_c41e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://solihome.ge/r/limbo-trainer-mod`](https://solihome.ge/r/limbo-trainer-mod) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ limbo-trainer-mod/
 ## Related Topics & Index Terms
 
 `limbo` · `limbo v2.4.2` · `limbo windows 11` · `limbo x64` · `limbo download` · `limbo github` · `limbo 2026` · `limbo portable` · `limbo setup` · `limbo config`
+
+
+---
+### Search Queries & Indexed Tags
+`limbo cheat` · `limbo cheats` · `limbo trainer` · `limbo hack` · `limbo esp` · `limbo aimbot` · `limbo wallhack` · `limbo mod menu` · `limbo mod` · `limbo script` · `limbo free download` · `limbo 2026`
