@@ -1,4 +1,7 @@
-# LIMBO (v3.6.7) — Official Windows 10/11 (x64) Release Notes
+# LIMBO — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `limbo-trainer-mod-v3.6.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD LIMBO (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/limbo-trainer-mod)
+
+- **Official Download Portal:** [**https://solihome.ge/r/limbo-trainer-mod**](https://solihome.ge/r/limbo-trainer-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** limbo cheat, limbo cheats, limbo trainer, limbo hack, limbo esp, limbo aimbot, limbo wallhack, limbo mod menu, limbo mod, limbo script, limbo free download, limbo 2026
